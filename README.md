@@ -371,7 +371,6 @@ npm run dev
 ### 6️⃣ Connect the gateway
 Configure the gateway's Wi-Fi/4G/Ethernet settings to point to your backend server endpoint, then power on the deployed nodes.
 
----
 
 ## 🗺️ Roadmap
 
